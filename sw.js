@@ -1,5 +1,5 @@
-const release = "1.10.0";
-const revision = "dcfc9aeb2e022e9ab7872f5a83b039a93d854f84b0216f188888f2939af3022f";
+const release = "1.11.0";
+const revision = "ed773ebdf5777c7f9cf4f4c8eb4330d62ba0f7f9429d19034559b2f82057285c";
 const files = [
   "UI-NOTICES.md",
   "apple-touch-icon.png",
